@@ -1,6 +1,6 @@
 # Triffids
 
-Triffids is a PWA web application and associated phone apps.
+Triffids is a Progressive Web Application, with associated phone apps.
 
 ## Mission statement
 
