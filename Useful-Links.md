@@ -1,0 +1,14 @@
+# Datasets
+
+* https://opendata.bristol.gov.uk/explore/dataset/trees/information/
+* https://opendata.bristol.gov.uk/explore/dataset/parks-and-greens-spaces/
+* https://opendata.bristol.gov.uk/explore/dataset/common-land-and-village-greens/
+* https://bristoltrees.space/Tree/collection
+* https://github.com/KitWallace/treemap/blob/master/data/trees.xml
+* https://openbenches.org/
+
+# Further information
+
+* https://help.opendatasoft.com/platform/en/setup.html
+* https://opendatasoft.github.io/ods-widgets/docs/#/api
+* https://ptes.org/campaigns/traditional-orchard-project/orchard-network/community-orchards/
