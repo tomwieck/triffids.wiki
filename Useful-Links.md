@@ -12,3 +12,19 @@
 * https://help.opendatasoft.com/platform/en/setup.html
 * https://opendatasoft.github.io/ods-widgets/docs/#/api
 * https://ptes.org/campaigns/traditional-orchard-project/orchard-network/community-orchards/
+
+# Inspiration
+
+Bristol Park Hive (and Kit)
+* http://www.bristolparkhive.com
+* https://twitter.com/bristolparkhive
+* http://kitwallace.co.uk/
+
+Bristol Tree Space
+* http://bristoltrees.space/Tree/
+
+Bristol Tree Fourm
+* https://bristoltreeforum.org/
+
+
+
