@@ -12,6 +12,8 @@
 * https://help.opendatasoft.com/platform/en/setup.html
 * https://opendatasoft.github.io/ods-widgets/docs/#/api
 * https://ptes.org/campaigns/traditional-orchard-project/orchard-network/community-orchards/
+* https://www.geograph.org.uk/
+* https://snazzymaps.com/style/15/subtle-grayscale
 
 # Inspiration
 
