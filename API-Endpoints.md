@@ -2,6 +2,8 @@
 
 Add and modify this document as we add and change endpoints.
 
+See [Data Spec](https://github.com/tomwieck/triffid/wiki/Data-Spec) for the data returned.
+
 ## Endpoints
 
 * `GET /api/v1/parks` 
