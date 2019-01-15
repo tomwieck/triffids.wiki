@@ -1,6 +1,6 @@
 # Triffids
 
-* [Live](http://triffids.gnomedia.net/) in progress.
+* [Live](https://triffids.gnomedia.net/) in progress.
 * [Github pages](https://github.com/tomwieck/triffid/)
 * [Trello](https://trello.com/b/KIAVPfJv/triffids-kanban)
 * [Zeplin](https://app.zeplin.io/project/5c278533420c9e112a3ff004/dashboard)
