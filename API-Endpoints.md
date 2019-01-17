@@ -12,6 +12,11 @@ See [Data Spec](https://github.com/tomwieck/triffid/wiki/Data-Spec) for the data
     -- find details of the park identified by pcode
 * `GET /api/v1/parks?lat=0.000&lng=0.000` 
     -- return the nearest park to this point
+
+    * To achieve this: we can use the Parks and Green Spaces API with a lat, long and distance in meters passed in: https://opendata.bristol.gov.uk/explore/dataset/parks-and-greens-spaces/api/?geofilter.distance=51.439413,+-2.589423,+100
+
+    * Details on the geofiltering here - https://help.opendatasoft.com/apis/ods-search-v1/#geo-filtering
+
 * `GET /api/v1/trees/{pcode}` 
     -- show trees in this park
 * `GET /api/v1/trees/{pcode}?latincode={latin_code}` 
