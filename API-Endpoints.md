@@ -24,6 +24,7 @@ See [Data Spec](https://github.com/tomwieck/triffid/wiki/Data-Spec) for the data
 * 200 -- All ok
 * 400 -- Bad syntax in Request
 * 404 -- Not found, invalid route
+* 429 -- Maximum reached (Too many API requests)
 * 500 -- Server fell over
 
 
