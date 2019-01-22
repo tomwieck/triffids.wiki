@@ -10,14 +10,16 @@ See [Data Spec](https://github.com/tomwieck/triffid/wiki/Data-Spec) for the data
     -- return a list of all parks
 * `GET /api/v1/parks/{pcode}` 
     -- find details of the park identified by pcode
-* `GET /api/v1/parks?lat=0.000&lng=0.000&radius=100` 
+* `GET /api/v1/parks/lat=0.000&lng=0.000&radius=100` 
     -- return the nearest parks to this point in a specified radius (in metres)
 * `GET /api/v1/trees/{pcode}` 
     -- show trees in this park
 * `GET /api/v1/trees/{pcode}?latincode={latin_code}` 
     -- show trees in this park of this species
-* `GET /api/v1/trees?lat=0.000&lng=0.000&radius=100` 
+* `GET /api/v1/trees/lat=0.000&lng=0.000&radius=100` 
     -- show trees at this location in a specified radius (in metres)
+* `GET /api/v1/benches/lat=0.000&lng=0.000&radius=100` 
+    -- show benches at this location in a specified radius (in metres). Note: OpenBenches returns a maximum of 20 results for each request
 
 ## HTTP Response codes
 
@@ -46,4 +48,3 @@ GET https://api.triffids.org/api/v1/trees?lat=0.000&lng=0.000
 
 With `/api/v1/parks/{pcode}` the pcode is the default modifier and becomes part of the URL, the singular version of the endpoint.
 Similarly with `/api/v1/trees/{pcode}`
-
