@@ -4,23 +4,25 @@ Add and modify this document as we add and change endpoints.
 
 See [Data Spec](https://github.com/tomwieck/triffid/wiki/Data-Spec) for the data returned.
 
-## Endpoints
+## Endpoints (based on `/api/v1`)
 
-* `GET /api/v1/parks` 
+* `GET /parks` 
     -- return a list of all parks
-* `GET /api/v1/parks/{pcode}` 
+* `GET /parks/{pcode}` 
     -- find details of the park identified by pcode
-* `GET /api/v1/parks/lat=0.000&lng=0.000&radius=100` 
+* `GET /parks/loc?lat=0.000&lng=0.000&radius=100` 
     -- return the nearest parks to this point in a specified radius (in metres)
-* `GET /api/v1/trees/{pcode}` 
+* `GET /parks/info/{pcode}
+    -- return the info page for the park
+* `GET /trees/{pcode}` 
     -- show trees in this park
-* `GET /api/v1/trees/{pcode}?latincode={latin_code}` 
+* `GET /trees/{pcode}?latincode={latin_code}` 
     -- show trees in this park of this species
-* `GET /api/v1/trees?treeid` 
+* `GET /trees?id=treeid` 
     -- show tree with this record ID (e.g. recordid=ec86bf43c7da17c479f9252e6bbcc8d6ef544a00)
-* `GET /api/v1/trees?lat=0.000&lng=0.000&radius=100` 
+* `GET /trees/loc?lat=0.000&lng=0.000&radius=100` 
     -- show trees at this location in a specified radius (in metres)
-* `GET /api/v1/benches?lat=0.000&lng=0.000&radius=100` 
+* `GET /benches/loc?lat=0.000&lng=0.000&radius=100` 
     -- show benches at this location in a specified radius (in metres). Note: OpenBenches returns a maximum of 20 results for each request
 
 ## HTTP Response codes
