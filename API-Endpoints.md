@@ -12,7 +12,7 @@ See [Data Spec](https://github.com/tomwieck/triffid/wiki/Data-Spec) for the data
     -- find details of the park identified by pcode
 * `GET /parks/loc?lat=0.000&lng=0.000&radius=100` 
     -- return the nearest parks to this point in a specified radius (in metres)
-* `GET /parks/info/{pcode}
+* `GET /parks/info/{pcode}`
     -- return the info page for the park
 * `GET /trees/{pcode}` 
     -- show trees in this park
