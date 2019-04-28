@@ -6,7 +6,7 @@ This is only possible with use of an SSH key installed on the server. Contact Ti
 
 Once signed in, home directory is `/home/triffids`.
 
-## Server side front end install
+## Front end update
 
 The front end site is delivered via `nginx` and the site is served from `~/app/triffids/dist/'.
 
@@ -19,9 +19,11 @@ $ git pull
 $ npm run build
 ```
 
-## Server side backend
+## Backend update
 
 The backend Python code is in `~/app/triffids/server/` and is served using `uWSGI`, a web server gateway interface that acts as the front for the python server.
+
+Backend code is updated when the previous `git pull` is run.
 
 The server can be restarted if needed with `sudo triffidsapi.sh restart`. Other commands available are `status`, `stop` and `start`. Although this is a sudo command, no password will be needed.
 
