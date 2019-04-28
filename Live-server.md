@@ -2,7 +2,7 @@
 
 ## Connecting to the server.
 
-This is only possible with use of an SSH key installed on the server. Contact Tim if needed. There is no password access.
+This is only possible with use of an SSH key installed on the server. Contact [Tim](https://github.com/jalal/) if needed. There is no password access.
 
 Once signed in, home directory is `/home/triffids`.
 
